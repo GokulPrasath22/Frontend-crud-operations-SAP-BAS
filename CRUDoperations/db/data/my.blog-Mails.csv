@@ -1,0 +1,4 @@
+ID,subject,body,recipient,isRead,isStarred
+7f30ed0d-c3c4-41be-a3b9-4bb652f50982,Project Update,The project is on track for the 2026 launch.,boss@company.com,false,true
+7421644e-17d4-47441e27566d7c0c-8634-,Dinner Tonight?,Are we still on for 7 PM at the Italian place?,friend@gmail.com,true,false
+eac9903a-c103-4762-b865-8b3e458fcaf8,Invoice #12345,Please find the attached invoice for last month.,finance@startup.io,false,false

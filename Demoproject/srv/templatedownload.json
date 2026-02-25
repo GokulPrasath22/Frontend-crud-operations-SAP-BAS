@@ -1,0 +1,19 @@
+[
+    {"key": "attachments", "label": "Attachments"},
+    {"key": "jobsubjobcode", "label": "Job Sub Job Code"},
+    {"key": "jobsubjobCodeDescrition", "label": "Job Description"},
+    {"key": "effectiveDate", "label": "Effective Date"},
+    {"key": "projectExternalCode", "label": "Project External Code"},
+    {"key": "projectName", "label": "Project Name"},
+    {"key": "expirationDate", "label": "Expiration Date"},
+    {"key": "policyNumber", "label": "Policy Number"},
+    {"key": "etpDescription", "label": "ETP Description"},
+    {"key": "etpJustification", "label": "ETP Justification"},
+    {"key": "etpCost", "label": "ETP Cost"},
+    {"key": "etpCurrency", "label": "ETP Currency"},
+    {"key": "jobReimbursible", "label": "Job Reimbursible"},
+    {"key": "approvers", "label": "Approvers"},
+    {"key": "comments", "label": "Comments"},
+    {"key": "reference", "label": "Reference"},
+    {"key": "system", "label": "System"}
+]

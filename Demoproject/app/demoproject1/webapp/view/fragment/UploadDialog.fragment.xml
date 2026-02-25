@@ -1,0 +1,31 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:unified="sap.ui.unified">
+
+    <Dialog
+        id="uploadDialog"
+        title="Upload File"
+        draggable="true"
+        resizable="true">
+
+        <VBox class="sapUiSmallMargin">
+            <unified:FileUploader
+                id="fileUploaders"
+                width="100%"
+                change=".onFileChange"
+                useMultipart="false"/>
+        </VBox>
+
+        <buttons>
+            <Button 
+                text="Upload" 
+                type="Emphasized" 
+                press=".onUploadDialog"/>
+            <Button 
+                text="Close" 
+                press=".onCloseUploadDialog"/>
+        </buttons>
+
+    </Dialog>
+</core:FragmentDefinition>

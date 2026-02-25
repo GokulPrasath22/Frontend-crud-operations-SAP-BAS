@@ -1,0 +1,35 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:f="sap.ui.layout.form">
+    <Dialog id="_IDGenDialog" title="Mail Details" contentWidth="400px">
+        <content>
+            <f:SimpleForm id="_IDGenSimpleForm1" 
+                editable="true" 
+                layout="ResponsiveGridLayout"
+                labelSpanL="3"
+                labelSpanM="3"
+                emptySpanL="4"
+                emptySpanM="4"
+                columnsL="1"
+                columnsM="1">
+                <f:content>
+                    <Label id="_IDGenLabel" text="Subject" required="true" />
+                    <Input id="_IDGenInput2" value="{localModel>/subject}" placeholder="Enter subject"/>
+                    
+                    <Label id="_IDGenLabel1" text="Recipient" required="true" />
+                    <Input id="_IDGenInput3" value="{localModel>/recipient}" placeholder="email@example.com" type="Email"/>
+                    
+                    <Label id="_IDGenLabel2" text="Message" />
+                    <TextArea id="_IDGenTextArea" value="{localModel>/body}" rows="6" placeholder="Write your message here..." width="100%"/>
+                </f:content>
+            </f:SimpleForm>
+        </content>
+        <beginButton>
+            <Button id="_IDGenButton" text="Save" type="Emphasized" press="onSaveMail" />
+        </beginButton>
+        <endButton>
+            <Button id="_IDGenButton3" text="Cancel" press="onCloseDialog" />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

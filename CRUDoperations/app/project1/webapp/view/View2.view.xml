@@ -1,0 +1,60 @@
+<mvc:View controllerName="project1.controller.View2"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Mailbox">
+        <Table
+            id="table"
+            mode="MultiSelect"
+            inset="false"
+            items="{localModel>/MyMailData}">
+            
+            <headerToolbar>
+                <OverflowToolbar>
+                    <Title text="Mails ({= ${localModel>/MyMailData}.length })" level="H2"/>
+                    <ToolbarSpacer />
+                    <Button 
+                        id="createButton"
+                        icon="sap-icon://add" 
+                        text="Create" 
+                        type="Emphasized" 
+                        press="onCreate"/>
+                    <Button 
+                        id="deleteButton"
+                        icon="sap-icon://delete" 
+                        text="Delete" 
+                        type="Transparent" 
+                        press="onDelete"/>
+                    <Button id="editButton" icon="sap-icon://edit" text="Edit" type="Transparent" press="onEdits" />
+                    <Button id="saveButton" icon="sap-icon://save" text="Save" type="Accept" press="onSave" visible="false" />
+                    <Button id="cancelButton" icon="sap-icon://sys-cancel" text="Cancel" type="Reject" press="onCancel" visible="false" />
+                </OverflowToolbar>
+            </headerToolbar>
+
+            <columns>
+                <Column>
+                    <Text text="Subject"/> 
+                </Column>
+                <Column>
+                    <Text text="Recipient"/> 
+                </Column>
+                <Column hAlign="End">
+                    <Text text="Status"/> 
+                </Column>
+            </columns>
+
+            <items>
+                <ColumnListItem id="idListItem" vAlign="Middle">
+                    <cells>
+                        <ObjectIdentifier title="{localModel>subject}" text="{localModel>body}" />
+                        <Text text="{localModel>recipient}" />
+                        <ObjectStatus 
+                            text="{= ${localModel>isStarred} ? 'Starred' : 'Normal' }" 
+                            state="{= ${localModel>isStarred} ? 'Warning' : 'None' }" 
+                            icon="{= ${localModel>isStarred} ? 'sap-icon://favorite' : 'sap-icon://unfavorite' }" />
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+    </Page>
+</mvc:View>
